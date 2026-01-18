@@ -1,0 +1,79 @@
+SIMPLE CALENDAR APP - SYSTEM ARCHITECTURE (SIMPLE VERSION)
+
+┌─────────────────────────────────────────┐
+│           USER INTERFACE                │
+│  ┌─────────────────────────────────────┐ │
+│  │        Splash Screen               │ │
+│  │     (Loading Animation)            │ │
+│  └─────────────────────────────────────┘ │
+│  ┌─────────────────────────────────────┐ │
+│  │       Calendar Display             │ │
+│  │   (Month Grid + Navigation)        │ │
+│  └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+                    │
+                    ▼
+┌─────────────────────────────────────────┐
+│         PRESENTATION LAYER              │
+│  ┌─────────────────────────────────────┐ │
+│  │      Jetpack Compose UI            │ │
+│  │    (Material Design 3 Theme)       │ │
+│  └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+                    │
+                    ▼
+┌─────────────────────────────────────────┐
+│         BUSINESS LOGIC                  │
+│  ┌─────────────────────────────────────┐ │
+│  │    Calendar Calculations           │ │
+│  │   (Date Logic + Month Navigation)  │ │
+│  └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+                    │
+                    ▼
+┌─────────────────────────────────────────┐
+│          DATA LAYER                     │
+│  ┌─────────────────────────────────────┐ │
+│  │      Local State Management        │ │
+│  │    (Current Month + UI State)      │ │
+│  └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+                    │
+                    ▼
+┌─────────────────────────────────────────┐
+│        ANDROID PLATFORM                 │
+│  ┌─────────────────────────────────────┐ │
+│  │     Android SDK + Kotlin           │ │
+│  │    (Touch Input + Display)         │ │
+│  └─────────────────────────────────────┘ │
+└─────────────────────────────────────────┘
+
+HOW TO CREATE THIS DIAGRAM:
+
+1. USE MICROSOFT WORD:
+   - Insert → Shapes → Rectangle
+   - Draw boxes and add text
+   - Use arrows to show connections
+
+2. USE DRAW.IO (FREE ONLINE):
+   - Go to app.diagrams.net
+   - Drag and drop shapes
+   - Add text and connect with arrows
+
+3. USE GOOGLE DRAWINGS:
+   - Create new drawing in Google Drive
+   - Insert shapes and text
+   - Export as image
+
+4. DRAW BY HAND:
+   - Use ruler for straight lines
+   - Label each box clearly
+   - Scan or photograph when done
+
+KEY COMPONENTS TO HIGHLIGHT:
+- Simple 5-layer architecture
+- No external dependencies
+- Offline operation
+- State-driven updates
+- Modern Android development practices
+

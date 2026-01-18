@@ -1,0 +1,53 @@
+SIMPLE CALENDAR ANDROID APPLICATION - USE CASE DIAGRAM (ASCII)
+
+Actors:
+- User (Primary)
+
+Use Cases:
+- Launch App
+- View Current Month
+- Navigate to Other Month
+- View Weekday Headers
+- Open Settings (future)
+- Toggle Theme (future)
+
+Relationships:
+- Launch App includes View Current Month
+- View Current Month includes View Weekday Headers
+- Open Settings includes Toggle Theme (future)
+
+Diagram:
+
+          +-------------------------+
+          |  SimpleCalendar App     |
+          |                         |
+          |  (UC1) Launch App       |<-----------------+
+          |        <<include>>      |                  |
+          |  (UC2) View Current     |                  |
+          |        Month            |                  |
+          |        <<include>>      |                  |
+          |  (UC3) View Weekday     |                  |
+          |        Headers          |                  |
+          |                         |                  |
+          |  (UC4) Navigate to      |<-----------------+
+          |        Other Month      |                  |
+          |                         |                  |
+          |  (UC5) Open Settings    |<----+            |
+          |        (future)         |     |            |
+          |        <<include>>      |     |            |
+          |  (UC6) Toggle Theme     |     |            |
+          |        (future)         |     |            |
+          +-------------------------+     |            |
+                                         |            |
+                  +----------------------/             |
+                  |                                   |
+               +--v--+                             +--v--+
+               |User |                             |User |
+               +-----+                             +-----+
+
+Notes:
+- The app focuses on simple viewing and month navigation.
+- Settings and theming are marked as future use cases.
+
+
+

@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+skinparam usecase {
+  BackgroundColor White
+  BorderColor Black
+}
+actor User
+rectangle "SimpleCalendar App" as App {
+  usecase "Launch App" as UC_Launch
+  usecase "View Current Month" as UC_ViewCurrent
+  usecase "Navigate to Other Month" as UC_Navigate
+  usecase "View Weekday Headers" as UC_Headers
+  usecase "Open Settings (future)" as UC_Settings
+  usecase "Toggle Theme (future)" as UC_Theme
+}
+
+User --> UC_Launch
+User --> UC_ViewCurrent
+User --> UC_Navigate
+User --> UC_Settings
+
+UC_Launch --> UC_ViewCurrent : <<include>>
+UC_ViewCurrent ..> UC_Headers : <<include>>
+UC_Settings ..> UC_Theme : <<include>>
+@enduml
+
+
+

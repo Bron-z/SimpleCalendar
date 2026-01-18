@@ -1,0 +1,112 @@
+SIMPLE CALENDAR ANDROID APPLICATION - CODE STRUCTURE DIAGRAM
+
+APPLICATION LAYER
+
+                    APPLICATION LAYER                           
+
+   
+                  MainActivity.kt                               
+      
+      onCreate()                                              
+      - enableEdgeToEdge()                                    
+      - setContent { SimpleCalenderTheme { CalendarApp() } }   
+      
+   
+
+                                
+                                
+
+                     UI COMPONENTS LAYER                        
+
+   
+                    CalendarApp()                              
+      
+      - State Management (currentMonth, showSplash)           
+      - Navigation Logic                                      
+      - View Switching (SplashScreen  MainCalendar)         
+      
+   
+   
+                    SplashScreen()                             
+      
+      - Animation States (alphaAnim, scaleAnim)               
+      - LaunchedEffect for animation triggers                 
+      - Fade-in and scale animations                          
+      
+   
+   
+                   MainCalendarView()                          
+      
+      - Calendar Grid Generation                              
+      - Month Navigation                                      
+      - Date Display Logic                                    
+      
+   
+
+                                
+                                
+
+                    THEME SYSTEM LAYER                          
+
+   
+                    SimpleCalenderTheme                        
+      
+      - Dark/Light theme detection                            
+      - Dynamic color support (Android 12+)                  
+      - MaterialTheme configuration                           
+      
+   
+   
+                      Color.kt                                 
+      
+      - Purple80, PurpleGrey80, Pink80 (Dark theme)          
+      - Purple40, PurpleGrey40, Pink40 (Light theme)         
+      
+   
+   
+                      Theme.kt                                 
+      
+      - DarkColorScheme configuration                         
+      - LightColorScheme configuration                        
+      - Dynamic color scheme selection                        
+      
+   
+   
+                      Type.kt                                  
+      
+      - Typography configuration                              
+      - Font styles and sizing                                
+      - Material Design 3 typography                          
+      
+   
+
+                                
+                                
+
+                    ANDROID FRAMEWORK LAYER                     
+
+   
+                    Jetpack Compose                            
+      
+      - @Composable functions                                 
+      - State management (remember, mutableStateOf)           
+      - Animation APIs (animateFloatAsState, AnimatedContent)  
+      
+   
+   
+                    Material Design 3                          
+      
+      - MaterialTheme                                         
+      - Material components (Icons, Buttons, etc.)            
+      - Color schemes and theming                             
+      
+   
+   
+                    Android Core                               
+      
+      - ComponentActivity                                     
+      - Bundle handling                                       
+      - Context management                                    
+      
+   
+

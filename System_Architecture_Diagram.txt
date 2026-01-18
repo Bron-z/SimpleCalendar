@@ -1,0 +1,89 @@
+SIMPLE CALENDAR ANDROID APPLICATION - SYSTEM ARCHITECTURE DIAGRAM
+
+┌─────────────────────────────────────────────────────────────────┐
+│                        USER INTERFACE LAYER                    │
+├─────────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  │
+│  │   Splash Screen │  │  Main Calendar  │  │   Settings      │  │
+│  │   (SplashScreen)│  │   (CalendarApp) │  │   (Future)      │  │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+                                │
+                                ▼
+┌─────────────────────────────────────────────────────────────────┐
+│                    PRESENTATION LAYER                          │
+├─────────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  │
+│  │  Jetpack Compose│  │  Material Design│  │   Animations    │  │
+│  │  UI Components  │  │      3 Theme    │  │   & Transitions │  │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+                                │
+                                ▼
+┌─────────────────────────────────────────────────────────────────┐
+│                     BUSINESS LOGIC LAYER                       │
+├─────────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  │
+│  │  Calendar Logic │  │  Month Navigation│  │  State Management│  │
+│  │  (Date Calculations)│  │  (Month Switching)│  │  (Compose State)│  │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+                                │
+                                ▼
+┌─────────────────────────────────────────────────────────────────┐
+│                      DATA LAYER                                │
+├─────────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  │
+│  │   Local Date    │  │   UI State      │  │   User Preferences│  │
+│  │   Calculations  │  │   (Remember)    │  │   (Future)      │  │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+                                │
+                                ▼
+┌─────────────────────────────────────────────────────────────────┐
+│                    ANDROID PLATFORM LAYER                      │
+├─────────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  │
+│  │   Android SDK   │  │   Kotlin Runtime│  │   Device Hardware│  │
+│  │   (API 24+)     │  │   & Coroutines  │  │   (Touch, Display)│  │
+│  └─────────────────┘  └─────────────────┘  └─────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+
+COMPONENT DESCRIPTIONS:
+
+1. USER INTERFACE LAYER:
+   - Splash Screen: Initial loading screen with animations
+   - Main Calendar: Primary calendar display and navigation
+   - Settings: Future feature for user preferences
+
+2. PRESENTATION LAYER:
+   - Jetpack Compose: Modern Android UI toolkit for declarative UI
+   - Material Design 3: Google's design system for consistent theming
+   - Animations: Smooth transitions and visual feedback
+
+3. BUSINESS LOGIC LAYER:
+   - Calendar Logic: Date calculations and calendar grid generation
+   - Month Navigation: Logic for switching between months
+   - State Management: Managing UI state using Compose state
+
+4. DATA LAYER:
+   - Local Date Calculations: Computing calendar dates and layouts
+   - UI State: Remembering current month, animations, etc.
+   - User Preferences: Future storage for user settings
+
+5. ANDROID PLATFORM LAYER:
+   - Android SDK: Core Android APIs and framework
+   - Kotlin Runtime: Programming language runtime
+   - Device Hardware: Touch input, display rendering
+
+DATA FLOW:
+User Touch Input → UI Layer → Presentation Layer → Business Logic → Data Layer → Platform Layer
+Platform Layer → Data Layer → Business Logic → Presentation Layer → UI Layer → User Display
+
+KEY FEATURES:
+- Offline-only operation (no network dependencies)
+- State-driven UI updates
+- Declarative UI programming with Jetpack Compose
+- Material Design 3 theming
+- Smooth animations and transitions
+
